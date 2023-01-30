@@ -1,5 +1,5 @@
 # Acta_01
-## Fecha de a reunión
+## Fecha de la reunión:
 30/01/2023
 
 ## Participantes:
