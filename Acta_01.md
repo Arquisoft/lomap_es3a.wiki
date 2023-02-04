@@ -1,5 +1,4 @@
-# Acta_01
-## 📅 Fecha de la reunión: 30/01/2023
+# 📅 Fecha de la reunión: 30/01/2023
 
 ## 👨‍🎓 Participantes en el acta:
 
