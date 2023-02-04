@@ -1,4 +1,7 @@
-# Wiki de lomap_es3a
+# 👨‍🎓 Grupo A - Laboratorio 3 👨‍🎓
+***
+
+
 ## 🖥️ Desarrolladores del proyecto:
 |        Desarrolladores        |         UOs        |
 |:-----------------------------:|:------------------:|
@@ -9,24 +12,27 @@
 |  Daviz Leszek Warzynski Abril | UO278968@uniovi.es |
 
 ## 🗺️ Descripción del proyecto:
+<p align="justify">
 Este proyecto se ha realizado en conjunto entre los desarrolladores previamente mostrados para la asignatura de Arquitectura del Software (ASW).
 Consiste en...
+</p>
 
 ## 📜 Actas de las reuniones:
-   - 1. [Acta_01](https://github.com/Arquisoft/lomap_es3a/wiki/Acta_01)
-   - 2. 
-   - 3. 
-   - 4. 
-   - 5. 
-   - 6. 
-   - 7. 
-   - 8. 
-   - 9. 
-   - 10. 
-   - 11. 
-   - 12. 
+<ol>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_01">Acta_01</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02">Acta_02</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02">Acta_02</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02">Acta_02</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02">Acta_02</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02">Acta_02</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02">Acta_02</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02">Acta_02</li>
+</ol>
 
 ## 🛠 Decisiones arquitectónicas:
-Para el desarrollo del proyecto se han tomado las siguientes decisiones:
-   - 
-    
+<p align="justify">
+Para el desarrollo del proyecto se han tomado las siguientes decisiones
+</p>
+<ul>
+   <li> </li>
+</ul>
