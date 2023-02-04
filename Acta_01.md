@@ -1,8 +1,7 @@
 # Acta_01
-## Fecha de la reunión:
-30/01/2023
+## 📅 Fecha de la reunión: 30/01/2023
 
-## Participantes:
+## 👨‍🎓 Participantes en el acta:
 
 |        Desarrolladores        |         UOs        |
 |:-----------------------------:|:------------------:|
@@ -12,27 +11,33 @@
 |    Omar Teixeira González     | UO281847@uniovi.es |
 |  Daviz Leszek Warzynski Abril | UO278968@uniovi.es |
 
-## Trabajo para la próxima sesión:
-    El grupo estará pendiente sobre si se añadirá otro integrante o no.
-    Omar modificará el README y la presentación del mismo.
-    Tareas a realizar por todos los miembros del grupo:
-        - Israel buscará información sobre React.
-        - Carlos buscará información sobre SOLID.
-        - David buscará la base de datos a utilizar.
-        - Raúl buscará información sobre TypeScript.
-        - Omar buscará información sobre tecnologías extra que se puedan utilizar en el desarrollo del proyecto.
+## 📓 Tareas:
+### Revisión previa:
+A pesar de ser la primera reunión, previamente ya habíamos formado el grupo de trabajo.
 
-## Revisión de tareas sobre reuniones anteriores:
-A pesar de ser la primera reunión, previamente ya hemos formado el grupo de trabajo.
+### Próxima sesión:
+<p align="justify">
+El grupo estará pendiente sobre si se añadirá otro integrante o no, además, Omar modificará el README y la presentación del mismo.
+</p>
+Tareas a realizar por todos los miembros del grupo:
+<ul>
+    <li>Israel buscará información sobre React.</li>
+    <li>Carlos buscará información sobre SOLID.</li>
+    <li>David buscará la base de datos a utilizar.</li>
+    <li>Raúl buscará información sobre TypeScript.</li>
+    <li>Omar buscará información sobre tecnologías extra que se puedan utilizar en el desarrollo del proyecto.</li>
+</ul>
 
-## Descripción decisiones tomadas:
+## 📑 Descripción decisiones tomadas:
 Se decide que la redacción de las actas será rotatoria entre los miembros del equipo. Se seguirá este orden:
-    1. Omar
-    2. Israel
-    3. Carlos
-    4. David
-    5. Raúl
+<ol>
+    <li>Omar</li>
+    <li>Israel</li>
+    <li>Carlos</li>
+    <li>David</li>
+    <li>Raúl</li>
+</ol>
 
-## Ramificación en Git:
-    Se ha creado una rama _develop_ para la realización del proyecto.
-    El formato de las ramas será _<característica-x>_, siendo x el número de la funcionalidad en concreto.
+## 🌲 Ramificación en Git:
+Se ha creado una rama _develop_ para la realización del proyecto.
+El formato de las ramas será _<característica-x>_, siendo x el número de la funcionalidad en concreto.
