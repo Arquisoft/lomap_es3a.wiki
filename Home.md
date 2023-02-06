@@ -4,7 +4,6 @@
 |        Desarrolladores        |         UOs        |
 |:-----------------------------:|:------------------:|
 |     Carlos Díez Fernández     | UO284373@uniovi.es |
-|     Raúl Fernández España     | UO278036@uniovi.es |
 |     Israel Solís Iglesias     | UO282162@uniovi.es |
 |    Omar Teixeira González     | UO281847@uniovi.es |
 |  David Leszek Warzynski Abril | UO278968@uniovi.es |
