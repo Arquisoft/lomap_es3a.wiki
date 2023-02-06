@@ -4,7 +4,7 @@
 |        Desarrolladores        |         UOs        |
 |:-----------------------------:|:------------------:|
 |     Carlos Díez Fernández     | UO284373@uniovi.es |
-|     Israel Solís Iglesias     | UO282162@uniovi.es |
+|     Raúl Fernández España     | UO278036@uniovi.es |
 |    Omar Teixeira González     | UO281847@uniovi.es |
 |  David Leszek Warzynski Abril | UO278968@uniovi.es |
 
@@ -33,9 +33,24 @@ Consiste en...
 </ol>
 
 ## 🛠 Decisiones arquitectónicas:
+<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
+<img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white">
+<img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
+<img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
+<img src="https://img.shields.io/badge/SolidJS-2c4f7c?style=for-the-badge&logo=solid&logoColor=c8c9cb">
 <p align="justify">
-Para el desarrollo del proyecto se han tomado las siguientes decisiones
+Para el desarrollo del proyecto se ha tomado la decisión de emplear las siguientes arquitecturas:
 </p>
 <ul>
-   <li> </li>
+   <li>React.</li> 
+   <li>Node.js.</li>
+   <li>TypeScript.</li>
+   <li>MongoDB.</li>
+   <li>SOLID.</li>
 </ul>
+
+## 🔗 Enlaces importantes:
+<ol>
+   <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a">aquí</a> para acceder al <strong>repositorio de Github</strong>.</li>
+   <li>Presione <a href="https://arquisoft.github.io/lomap_es3a/">aquí</a> para acceder a la <strong>documentación del proyecto</strong>.</li>
+</ol>
