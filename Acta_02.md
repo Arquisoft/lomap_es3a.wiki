@@ -6,7 +6,6 @@
 |:-----------------------------:|:------------------:|
 |     Carlos Díez Fernández     | UO284373@uniovi.es |
 |     Raúl Fernández España     | UO278036@uniovi.es |
-|     Israel Solís Iglesias     | UO282162@uniovi.es |
 |    Omar Teixeira González     | UO281847@uniovi.es |
 |  David Leszek Warzynski Abril | UO278968@uniovi.es |
 
@@ -15,24 +14,27 @@
 Hemos investigado sobre las tecnologías a utilizar en el proyecto.
 
 ### Próxima sesión:
-<p align="justify">
-El grupo estará pendiente sobre si se añadirá otro integrante o no, además, Omar modificará el README y la presentación del mismo.
+<p>
+Tareas a realizar sobre la documentación:
 </p>
+<ul>
+    <li>Carlos: Atributos de calidad</li>
+    <li>Raúl: Stakeholders</li>
+    <li>Omar: Requisitos generales</li>
+    <li>David: Introducción y metas</li>
+</ul>
 Tareas a realizar por todos los miembros del grupo:
 <ul>
-    <li></li>
+    <li>Decidir un nombre para la aplicación</li>
 </ul>
 
 ## 📑 Descripción decisiones tomadas:
-Se decide que la redacción de las actas será rotatoria entre los miembros del equipo. Se seguirá este orden:
-<ol>
-    <li>Omar</li>
-    <li>Israel</li>
-    <li>Carlos</li>
-    <li>David</li>
-    <li>Raúl</li>
-</ol>
+Se ha creado una carpeta en OneDrive para compartir los recursos necesarios para la documentación.
+Se ha creado una rama en el repositorio para empezar a desarrollar la documentación.
+División de la primera parte de la documentación.
+
+## Incidencias
+Hemos perdido a un desarrollador del proyecto debido a la nueva distribución de los grupos para el desarrollo.
 
 ## 🌲 Ramificación en Git:
-Se ha creado una rama _develop_ para la realización del proyecto.
-El formato de las ramas será _<característica-x>_, siendo x el número de la funcionalidad en concreto.
+Se ha creado una rama _documentation_ para la realización del proyecto.
