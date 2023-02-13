@@ -28,7 +28,7 @@ Tareas a realizar por todos los miembros del grupo:
     <li>Decidir un nombre para la aplicación</li>
 </ul>
 
-## 📑 Descripción decisiones tomadas:
+## 📑 Trabajo realizado en clase:
 Se ha creado una carpeta en OneDrive para compartir los recursos necesarios para la documentación.
 Se ha creado una rama en el repositorio para empezar a desarrollar la documentación.
 División de la primera parte de la documentación.
