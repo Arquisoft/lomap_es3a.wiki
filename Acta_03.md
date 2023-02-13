@@ -12,10 +12,10 @@
 ## 📓 Tareas:
 ### Revisión previa:
 <p align="justify">
-Hemos cumplido los objetivos de la anterior sesión, completando la documentación del documento "01_introduction_and_goals.adoc". Además, pese a no estar en los objetivos del anterior acta, hemos desarrollado el documento "02_architecture_constraints.adoc". Además, también se ha creado el kanban del proyecto y varias issues para éste, puede acceder a través del siguiente <a href="https://github.com/orgs/Arquisoft/projects/24">enlace</a>. 
+Hemos cumplido los objetivos de la anterior sesión, completando la documentación del documento "01_introduction_and_goals.adoc", y, pese a no estar en los objetivos del anterior acta, hemos redactado el documento "02_architecture_constraints.adoc". Además, también se ha creado el _kanban_ del proyecto y varias issues para éste, se puede acceder a través del siguiente <a href="https://github.com/orgs/Arquisoft/projects/24">enlace</a>. 
 </p>
 <p align="justify">
-También, se ha desarrollado el logo de la aplicación junto con el nombre de esta. El nombre elegido para la aplicación es GOMap!
+También, se ha desarrollado el logo de la aplicación junto con el nombre de ésta, GOMap!
 </p>
 
 ### Próxima sesión:
