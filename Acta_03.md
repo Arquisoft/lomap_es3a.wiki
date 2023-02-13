@@ -17,6 +17,7 @@ Hemos cumplido los objetivos de la anterior sesión, completando la documentaci�
 <p align="justify">
 También, se ha desarrollado el logo de la aplicación junto con el nombre de esta. El nombre elegido para la aplicación es GOMap!
 </p>
+
 ### Próxima sesión:
 <p align="justify">
 Tareas a realizar por todos los miembros del grupo:
@@ -26,9 +27,12 @@ Tareas a realizar por todos los miembros del grupo:
     <li>Implementar la opción de login.</li>
 </ul>
 
-## 📑 Descripción decisiones tomadas:
+## 📑 Trabajo realizado en clase:
 <p align="justify">
 Terminar de desarrollar la documentación del proyecto e implementar la función de login.
+</p>
+<p align="justify">
+Desplegar una primera versión de la documentación.
 </p>
 
 ## 🌲 Ramificación en Git:
