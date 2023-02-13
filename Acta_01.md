@@ -27,7 +27,7 @@ Tareas a realizar por todos los miembros del grupo:
     <li>Omar buscará información sobre tecnologías extra que se puedan utilizar en el desarrollo del proyecto.</li>
 </ul>
 
-## 📑 Descripción decisiones tomadas:
+## 📑 Trabajo realizado en clase:
 Se decide que la redacción de las actas será rotatoria entre los miembros del equipo. Se seguirá este orden:
 <ol>
     <li>Omar</li>
