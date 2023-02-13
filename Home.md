@@ -32,7 +32,7 @@ Consiste en una aplicación, llamada GOMap!, en la que se dispondrá de mapas do
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_12">Acta_12</a>.</li>
 </ol>
 
-## 🛠 Decisiones arquitectónicas:
+## 🛠 Decisiones arquitectónicas: <SE SIGUE ESTUDIANDO, ESTO ES PROVISIONAL>
 <p align="justify">
 Para el desarrollo del proyecto se ha tomado la decisión de emplear las siguientes arquitecturas:
 </p>
