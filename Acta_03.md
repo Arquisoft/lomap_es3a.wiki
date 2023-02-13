@@ -11,7 +11,9 @@
 
 ## 📓 Tareas:
 ### Revisión previa:
-Hemos cumplido los objetivos de la anterior sesión, completando la documentación del documento "01_introduction_and_goals.adoc". Además, pese a no estar en los objetivos del anterior acta, hemos desarrollado el documento "02_architecture_constraints.adoc".
+<p align="justify">
+Hemos cumplido los objetivos de la anterior sesión, completando la documentación del documento "01_introduction_and_goals.adoc". Además, pese a no estar en los objetivos del anterior acta, hemos desarrollado el documento "02_architecture_constraints.adoc". Además, también se ha creado el kanban del proyecto y varias issues para éste, puede acceder a través del siguiente <a href="https://github.com/orgs/Arquisoft/projects/24">enlace</a>.
+</p>
 
 ### Próxima sesión:
 <p align="justify">
