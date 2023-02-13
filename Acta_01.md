@@ -32,8 +32,8 @@ Se decide que la redacción de las actas será rotatoria entre los miembros del 
 <ol>
     <li>Omar</li>
     <li>Israel</li>
-    <li>Carlos</li>
     <li>David</li>
+    <li>Carlos</li>
     <li>Raúl</li>
 </ol>
 
