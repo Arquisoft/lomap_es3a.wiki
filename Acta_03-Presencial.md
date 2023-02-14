@@ -26,18 +26,18 @@ Tareas a realizar por todos los miembros del grupo:
     <li>
     Desarrollar el resto de documentos que quedan para completar la documentación:
     <ol type="1">
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/4">Introducción y Metas</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/10">Restricciones de la Arquitectura</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/11">Alcance y Contexto del Sistema</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/12">Estrategia de la solución</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/13">Vista de bloques</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/14">Vista de Ejecución</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/15">Vista de Despliegue</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/16">Conceptos Transversales (Cross-cutting)</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/17">Decisiones de Diseño</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/18">Requerimientos de Calidad</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/19">Riesgos y deuda técnica</a></li>
-        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/20">Glosario</a></li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/4">Introducción y Metas</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/10">Restricciones de la Arquitectura</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/11">Alcance y Contexto del Sistema</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/12">Estrategia de la solución</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/13">Vista de bloques</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/14">Vista de Ejecución</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/15">Vista de Despliegue</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/16">Conceptos Transversales (Cross-cutting)</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/17">Decisiones de Diseño</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/18">Requerimientos de Calidad</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/19">Riesgos y deuda técnica</a>.</li>
+        <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/20">Glosario</a>.</li>
     </ol>
     </li>
     <li>Implementar la opción de login.</li>
