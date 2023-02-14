@@ -1,4 +1,4 @@
-# 👨‍🎓 Grupo A - Laboratorio 3 👨‍🎓
+# 👨‍🎓 GOMap!® -  lomap_es3a 👨‍🎓
 
 ## 🖥️ Desarrolladores del proyecto:
 |        Desarrolladores        |         UOs        |
