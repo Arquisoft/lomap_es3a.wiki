@@ -36,6 +36,9 @@ Consiste en una aplicación, llamada GOMap!, en la que se dispondrá de mapas do
 ### Telemáticas:
 <ol>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_01-Telemática">Acta_01</a>.</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02-Telemática">Acta_02</a>.</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_03-Telemática">Acta_03</a>.</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_04-Telemática">Acta_04</a>.</li>
 </ol>
 
 ## 🛠 Decisiones arquitectónicas: <SE SIGUE ESTUDIANDO, ESTO ES PROVISIONAL>
