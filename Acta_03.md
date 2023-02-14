@@ -25,7 +25,7 @@ Tareas a realizar por todos los miembros del grupo:
 <ul>
     <li>
     Desarrollar el resto de documentos que quedan para completar la documentación:
-    <ol>
+    <ol type="1">
         <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/4">Introducción y Metas</a></li>
         <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/10">Restricciones de la Arquitectura</a></li>
         <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/11">Alcance y Contexto del Sistema</a></li>
