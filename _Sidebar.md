@@ -26,7 +26,7 @@
 </ol>
 
 ## Descripciones extendidas sobre las decisiones arquitectónicas.
-<p algin="justify">
+<p align="justify">
 Página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wiki/DecisionesArquitectonicas">decisiones arquitectónicas</a>.
 </p>
 <ul>
