@@ -60,6 +60,9 @@ Para el desarrollo del proyecto se ha tomado la decisión de emplear las siguien
 <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
 <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
 <img src="https://img.shields.io/badge/SolidJS-2c4f7c?style=for-the-badge&logo=solid&logoColor=c8c9cb">
+<p align="justify">
+No obstante, si se quiere ver una información más extendida, puede hacerse a través de la página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wiki/DecisionesArquitectonicas">decisiones arquitectónicas</a>.
+</p>
 
 ## 🔗 Enlaces importantes:
 <ol>
