@@ -1,6 +1,7 @@
-# Enlaces entre las distintas actas del proyecto.
+# Panel de Navegación de GOMap!Ⓡ - lomap_es3a
 <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Home">Home</a>.
-## Presenciales:
+## Actas de desarrollo:
+### Presenciales:
 <ol>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_01-Presencial">Acta_01</a>.</li>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02-Presencial">Acta_02</a>.</li>
@@ -16,10 +17,16 @@
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_12-Presencial">Acta_12</a>.</li>
 </ol>
 
-## Telemáticas:
+### Telemáticas:
 <ol>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_01-Telemática">Acta_01</a>.</li>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02-Telemática">Acta_02</a>.</li>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_03-Telemática">Acta_03</a>.</li>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_04-Telemática">Acta_04</a>.</li>
 </ol>
+
+## Descripciones extendidas sobre las decisiones arquitectónicas.
+<ul>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/React">React</a>.</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/NodeJS">Node.js</a>.</li>
+</ul
