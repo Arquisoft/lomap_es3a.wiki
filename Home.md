@@ -1,4 +1,7 @@
 # 👨‍🎓 GOMap!® -  lomap_es3a 👨‍🎓
+<p align="center">
+<img src="https://user-images.githubusercontent.com/91057639/218590043-d4243147-e5c0-4f7b-8fed-12ed8d290490.png" width="640" height="320">
+</p>
 
 ## 🖥️ Desarrolladores del proyecto:
 |        Desarrolladores        |         UOs        |
@@ -46,8 +49,8 @@ Consiste en una aplicación, llamada GOMap!, en la que se dispondrá de mapas do
 Para el desarrollo del proyecto se ha tomado la decisión de emplear las siguientes arquitecturas:
 </p>
 <ul>
-   <li>React.</li> 
-   <li>Node.js.</li>
+   <li>React. Hemos decidido utilizarlo basándonos en la información que se nos da en clase, ya que puede ser un buen punto de partida para adaptarse al desarrollo.</li> 
+   <li>Node.js. Hemos decidido utilizarlo, porque forma parte de las guías para desplegar la aplicación o la documentación.</li>
    <li>TypeScript.</li>
    <li>MongoDB.</li>
    <li>SOLID.</li>
@@ -60,6 +63,9 @@ Para el desarrollo del proyecto se ha tomado la decisión de emplear las siguien
 
 ## 🔗 Enlaces importantes:
 <ol>
-   <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a">aquí</a> para acceder al <strong>repositorio de Github</strong>.</li>
-   <li>Presione <a href="https://arquisoft.github.io/lomap_es3a/">aquí</a> para acceder a la <strong>documentación del proyecto</strong>.</li>
+   <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a">aquí</a> para acceder al <strong><em>repositorio de GitHub</em></strong>.</li>
+   <li>Presione <a href="https://arquisoft.github.io/lomap_es3a/">aquí</a> para acceder a la <strong><em>documentación del proyecto</em></strong>.</li>
+   <li>Presione <a href="https://github.com/orgs/Arquisoft/projects/24">aquí</a> para acceder a la <strong><em>organización del proyecto</em></strong>.</li>
+   <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a/issues">aquí</a> para acceder a las <strong><em>issues del proyecto</strong></em>.</li>
+   <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a/discussions">aquí</a> para acceder a las <strong><em>discusiones del proyecto</strong></em>.</li>
 </ol>
