@@ -29,4 +29,5 @@
 <ul>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/React">React</a>.</li>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/NodeJS">Node.js</a>.</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/TypeScript">TypeScript</a>.</li>
 </ul
