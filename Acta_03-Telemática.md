@@ -4,7 +4,7 @@
 
 |        Desarrolladores        |         UOs        |
 |:-----------------------------:|:------------------:|
-|     Carlos Díez Fernández     | UO284373@uniovi.es |
+|     Carlos Diez Fernández     | UO284373@uniovi.es |
 |    Omar Teixeira González     | UO281847@uniovi.es |
 |  David Leszek Warzynski Abril | UO278968@uniovi.es |
 
