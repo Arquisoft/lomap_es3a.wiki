@@ -11,15 +11,12 @@
 |    Omar Teixeira González     | UO281847@uniovi.es | <a href="https://github.com/Omitg24"><img alt="Omar" src="https://img.shields.io/badge/UO281847-Omar Teixeira-red"></a> |
 |  David Leszek Warzynski Abril | UO278968@uniovi.es | <a href="https://github.com/UO278968"><img alt="David" src="https://img.shields.io/badge/UO278968-David Warzynski-purple"></a> |
 
-
-
-
 ## 🗺️ Descripción del proyecto:
 <p align="justify">
 Este proyecto se ha realizado en conjunto entre los desarrolladores previamente mostrados para la asignatura de Arquitectura del Software (ASW).
 </p>
 <p align="justify">
-Consiste en una aplicación, llamada GOMap!, en la que se dispondrá de mapas donde el usuario podrá añadir marcadores y obtener más información sobre una ubicación en concreto. 
+Consiste en una aplicación, llamada GOMap!Ⓡ, en la que se dispondrá de mapas donde el usuario podrá añadir marcadores y obtener más información sobre una ubicación en concreto. 
 </p>
 
 ## 📜 Actas de las reuniones:
