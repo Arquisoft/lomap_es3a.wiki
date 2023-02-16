@@ -27,7 +27,7 @@
 
 ## Descripciones extendidas sobre las decisiones arquitectónicas.
 <p align="justify">
-Página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wiki/DecisionesArquitectonicas">decisiones arquitectónicas</a>.
+Página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Decisiones-Arquitectonicas">decisiones arquitectónicas</a>.
 </p>
 <ul>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/React">React</a>.</li>
