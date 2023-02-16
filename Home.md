@@ -68,7 +68,8 @@ No obstante, si se quiere ver una información más extendida, puede hacerse a t
 <ol>
    <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a">aquí</a> para acceder al <strong><em>repositorio de GitHub</em></strong>.</li>
    <li>Presione <a href="https://arquisoft.github.io/lomap_es3a/">aquí</a> para acceder a la <strong><em>documentación del proyecto</em></strong>.</li>
-   <li>Presione <a href="https://github.com/orgs/Arquisoft/projects/24">aquí</a> para acceder a la <strong><em>organización del proyecto</em></strong>.</li>
+   <li>Presione <a href="https://github.com/orgs/Arquisoft/projects/24">aquí</a> para acceder al <strong><em>kanban general del proyecto</em></strong>.</li>
+   <li>Presione <a href="https://github.com/orgs/Arquisoft/projects/52">aquí</a> para acceder al <strong><em>kanban de documentación del proyecto</em></strong>.</li>
    <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a/issues">aquí</a> para acceder a las <strong><em>issues del proyecto</strong></em>.</li>
    <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a/discussions">aquí</a> para acceder a las <strong><em>discusiones del proyecto</strong></em>.</li>
 </ol>
