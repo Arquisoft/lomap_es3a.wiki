@@ -17,7 +17,10 @@ Desde la anterior reunión, en la que se repartieron los distintos documentos a 
 
 ## 📑 Trabajo realizado en casa:
 <p align="justify">
-Durante la reunión, hemos revisado todos los documentos que realizó cada miembro del equipo, mejorando algunos aspectos de estos. Finalmente, hemos subido la documentación a la <a href="https://arquisoft.github.io/lomap_es3a/">página web de la asignatura</a>. Una vez realizado esto, hemos cerrado la <a href="https://github.com/Arquisoft/lomap_es3a/issues/43">issue</a> correspondiente a este punto de la reunión.
+Durante la reunión, hemos revisado todos los documentos que realizó cada miembro del equipo, mejorando algunos aspectos de estos. Finalmente, hemos subido la documentación a la <a href="https://arquisoft.github.io/lomap_es3a/">página web de la asignatura</a>. Una vez realizado esto, hemos cerrado la <a href="https://github.com/Arquisoft/lomap_es3a/issues/43">issue</a> correspondiente a este punto de la reunión. 
+</p>
+<p align="justify">
+Por otro lado, hemos redactado los autoinformes de esta primera entrega, detallando el trabajo que ha realizado cada miembro del equipo. A su vez, revisamos cada uno de estos autoinformes y cerramos las issues correspondientes.
 </p>
 
 ## 🌲 Ramificación en Git:
