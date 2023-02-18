@@ -11,12 +11,14 @@
 
 ## 📓 Tareas:
 ### Revisión previa:
-
+<p align="justify">
+Desde la anterior reunión, en la que se repartieron los distintos documentos a realizar, se cumplieron los objetivos fijados, ya que todos los miembros del equipo redactaron los documentos correspondientes.
+</p>
 
 ## 📑 Trabajo realizado en casa:
 <p align="justify">
-
+Durante la reunión, hemos revisado todos los documentos que realizó cada miembro del equipo, mejorando algunos aspectos de estos. Finalmente, hemos subido la documentación a la <a href="https://arquisoft.github.io/lomap_es3a/">página web de la asignatura</a>. Una vez realizado esto, hemos cerrado el issue #43.
 </p>
 
 ## 🌲 Ramificación en Git:
-Se ha creado una rama _testing_ destinada a las pruebas de funcionalidad de la aplicación.
+Se ha subido la primera versión de la documentación a la rama _gh_pages_ y, posteriormente, al resto de ramas.
