@@ -25,7 +25,7 @@
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_04-Telemática">Acta_04</a>.</li>
 </ol>
 
-## Descripciones extendidas sobre las decisiones arquitectónicas.
+## Decisiones Arquitectónicas.
 <p align="justify">
 Página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Decisiones-Arquitectonicas">decisiones arquitectónicas</a>.
 </p>
