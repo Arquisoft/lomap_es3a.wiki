@@ -25,7 +25,7 @@ Tareas a realizar por todos los miembros del grupo:
 </p>
 <ul>
     <li>
-    Desarrollar el resto de documentos que quedan para completar la documentación:
+    Mejorar y corregir las siguientes issues en la documentación
     <ol type="1">
         <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/66">Justificar la usabilidad la aplicación</a>.</li>
         <li><a href="https://github.com/Arquisoft/lomap_es3a/issues/67">Justificar la mantenibilidad de la aplicación</a>.</li>
