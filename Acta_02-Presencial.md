@@ -33,7 +33,7 @@ Se ha creado una carpeta en OneDrive para compartir los recursos necesarios para
 Se ha creado una rama en el repositorio para empezar a desarrollar la documentación.
 División de la primera parte de la documentación.
 
-## 🥲 Incidencias
+## 🥲 Incidencias:
 Hemos perdido a un desarrollador del proyecto debido a la nueva distribución de los grupos para el desarrollo.
 
 ## 🌲 Ramificación en Git:
