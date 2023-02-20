@@ -47,7 +47,3 @@ Hemos revisado junto a Irene Cid Rico la documentación llegando a la conclusió
 <p align="justify">
 
 </p>
-
-## 🌲 Ramificación en Git:
-Se ha creado una rama _login_ para la realización de la función login.
-El formato de las ramas será _<característica-x>_, siendo x el número de la funcionalidad en concreto.
