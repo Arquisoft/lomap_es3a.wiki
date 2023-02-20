@@ -49,7 +49,7 @@ Tareas a realizar por todos los miembros del grupo:
 Hemos revisado junto a Irene Cid Rico la documentación llegando a la conclusión de que hay ciertas partes mejorables para las cuales se han creado las siguientes issues para su posterior mejora.
 </p>
 <p align="justify">
-Desplegar una primera versión de la documentación.
+
 </p>
 
 ## 🌲 Ramificación en Git:
