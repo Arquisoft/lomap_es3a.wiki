@@ -25,12 +25,12 @@
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_04-Telemática">Acta_04</a>.</li>
 </ol>
 
-## Decisiones Arquitectónicas.
+## Decisiones Arquitectónicas (ADR).
 <p align="justify">
 Página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Decisiones-Arquitectonicas">decisiones arquitectónicas</a>.
 </p>
 <ul>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/React">React</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/NodeJS">Node.js</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/TypeScript">TypeScript</a>.</li>
+   <li>(ADR#1)<a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR#1)-React">React</a>.</li>
+   <li>(ADR#2)<a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR#2)-NodeJS">Node.js</a>.</li>
+   <li>(ADR#3)<a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR#3)-TypeScript">TypeScript</a>.</li>
 </ul
