@@ -25,8 +25,7 @@
 </ul>
 
 ## 📑 Trabajo realizado en clase:
-Puesta en común de los conocimientos aprendidos en la semana.
-Comienzo del desarrollo de los diseños de pantalla.
+Puesta en común de los conocimientos aprendidos en la semana y comienzo del desarrollo de los diseños de pantalla.
 
 ## 🌲 Ramificación en Git:
 Se ha creado una rama _design_ para la realización de los prototipos de pantalla y futuros diseños.
