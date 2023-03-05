@@ -23,6 +23,9 @@ Durante la reunión hemos tomado más decisiones que pueden servirnos en el desa
 También se han revisado la implementación actual y el estado de la misma, teniendo como objetivo tener una primera versión del prototipo para el jueves día 9 de marzo, días antes de la entrega, con motivo de poder realizar cambios y revisiones de última hora.
 </p>
 <p align="justify">
+Hemos comentado que para las PR (Pull Requests) relacionadas con el desarrollo, serán única y exclusivamente validadas por uno de los otros miembros del equipo, de forma que se haga como está pensado, ya que, anteriormente cada desarrollador estaba cerrando sus propias PR, pero se hacía debido a que esas modificaciones solían ser en documentos independientes, pero ahora, que empieza el desarrollo de la aplicación, se va a realizar de forma correcta.
+</p>
+<p align="justify">
 Por último, hemos tomado la decisión de cambiar el entorno de desarrollo, pasando de IntelliJ a Webstorm, también de JetBrains, pero, como su propio nombre indica, más enfocado al desarrollo Web.
 </p>
 
