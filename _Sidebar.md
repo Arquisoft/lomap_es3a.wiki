@@ -24,6 +24,9 @@
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_03-Telemática">Acta_03</a>.</li>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_04-Telemática">Acta_04</a>.</li>
    <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_05-Telemática">Acta_05</a>.</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_06-Telemática">Acta_06</a>.</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_07-Telemática">Acta_07</a>.</li>
+   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_08-Telemática">Acta_08</a>.</li>
 </ol>
 
 ## Decisiones Arquitectónicas (ADR).
