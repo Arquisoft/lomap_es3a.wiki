@@ -18,10 +18,10 @@
 
 ### Próxima sesión:
 <ul>
-   <li>Omar: Menú de opciones para el mapa</li>
-   <li>Carlos: añadir marcadores</li>
-   <li>David: realizar el nav con la opción del login</li>
-   <li>Raúl: realizar el Home</li>
+   <li>Omar: Diseño principal de la página, menú de opciones del mapa.</li>
+   <li>Carlos: Añadir marcadores al mapa, panel de tecnologías, y enrutamiento entre páginas.</li>
+   <li>David: Añadir la opción de Log In y Register al nav</li>
+   <li>Raúl: Realizar el carrusel de imágenes</li>
 </ul>
 
 ## 📑 Trabajo realizado en clase:
