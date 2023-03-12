@@ -4,7 +4,7 @@
 Las decisiones arquitectónicas son aquellas decisiones que hacen referencia a un requerimiento funcional o no funcional con respecto a la arquitectura de la aplicación o proyecto a desarrollar.
 </p>
 
-### Enlaces a las decisiones:
+### 🔗 Enlaces a las decisiones:
 <p align="justify">
 A través de la siguiente lista se puede acceder a cada una de las decisiones arquitectónicas que se han tomado a lo largo del proyecto, mostrando fecha de la decisión, el estado en el que se encuentra, el contexto por el que se ha tomado la decisión, además de la decisión en cuestión y las consecuencias de ésta, puede verse en más detalle a través de ADR0, la cual representa la plantilla que se ha seguido para el resto.
 </p>
