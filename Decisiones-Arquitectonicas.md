@@ -10,15 +10,16 @@ A través de la siguiente lista se puede acceder a cada una de las decisiones ar
 </p>
 <ul>
    <li>(ADR#0) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR0)-Template">Template</a>.</li>
-   <li>(ADR#1) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR1)-ReactJS">ReactJS</a>.</li>
-   <li>(ADR#2) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR2)-NodeJS">NodeJS</a>.</li>
-   <li>(ADR#3) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR3)-TypeScript">TypeScript</a>.</li>
-   <li>(ADR#4) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR4)-SOLID">SOLID</a>.</li>
-   <li>(ADR#5) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR5)-IntelliJ">IntelliJ</a>.</li>
-   <li>(ADR#6) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR6)-WebStorm">WebStorm</a>.</li>
-   <li>(ADR#7) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR7)-MongoDB">MongoDB</a>.</li>
-   <li>(ADR#8) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR8)-Figma">Figma</a>.</li>
-   <li>(ADR#9) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR9)-OpenStreetMap">OpenStreetMap</a>.</li>
-   <li>(ADR#10) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR10)-PlantUML">PlantUML</a>.</li>
-   <li>(ADR#11) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR11)-draw.io">draw.io</a>.</li>
+   <li>(ADR#1) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR1)-Angular">Angular</a>.</li>
+   <li>(ADR#2) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR2)-ReactJS">ReactJS</a>.</li>
+   <li>(ADR#3) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR3)-NodeJS">NodeJS</a>.</li>
+   <li>(ADR#4) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR4)-TypeScript">TypeScript</a>.</li>
+   <li>(ADR#5) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR5)-SOLID">SOLID</a>.</li>
+   <li>(ADR#6) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR6)-IntelliJ">IntelliJ</a>.</li>
+   <li>(ADR#7) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR7)-WebStorm">WebStorm</a>.</li>
+   <li>(ADR#8) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR8)-MongoDB">MongoDB</a>.</li>
+   <li>(ADR#9) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR9)-Figma">Figma</a>.</li>
+   <li>(ADR#10) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR10)-OpenStreetMap">OpenStreetMap</a>.</li>
+   <li>(ADR#11) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR11)-PlantUML">PlantUML</a>.</li>
+   <li>(ADR#12) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR12)-draw.io">draw.io</a>.</li>
 </ul
