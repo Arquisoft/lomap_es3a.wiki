@@ -20,6 +20,7 @@ Hemos puesto conocimientos en común, y tomado decisiones sobre como usar las te
 Durante la reunión hemos tomado más decisiones que pueden servirnos en el desarrollo del proyecto, y revisado como va el prototipo.
 <p align="justify">
 Hemos resuelto dudas entre los integrantes sobre las diferentes tecnologías que estamos utilizando en el proyecto y hemos acordado el sistema de creación para las css de al aplicación
+</p>
 <p align="justify">
 Y Carlos ha trabajado en la documentación y ha investigado sobre el funcionamiento de las routes de BootStrap.
 </p>
