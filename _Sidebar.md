@@ -34,6 +34,7 @@
 Página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Decisiones-Arquitectonicas">decisiones arquitectónicas</a>.
 </p>
 <ul>
+   <li>(ADR#0) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR0)-Template">Template</a>.</li>
    <li>(ADR#1) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR1)-ReactJS">ReactJS</a>.</li>
    <li>(ADR#2) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR2)-NodeJS">NodeJS</a>.</li>
    <li>(ADR#3) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR3)-TypeScript">TypeScript</a>.</li>
