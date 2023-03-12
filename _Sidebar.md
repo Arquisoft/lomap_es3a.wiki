@@ -1,33 +1,60 @@
 # Panel de Navegación de GOMap!Ⓡ - lomap_es3a
 <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Home">Home</a>.
 ## Actas de desarrollo:
-### Presenciales:
-<ol>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_01-Presencial">Acta_01</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02-Presencial">Acta_02</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_03-Presencial">Acta_03</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_04-Presencial">Acta_04</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_05-Presencial">Acta_05</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_06-Presencial">Acta_06</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_07-Presencial">Acta_07</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_08-Presencial">Acta_08</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_09-Presencial">Acta_09</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_10-Presencial">Acta_10</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_11-Presencial">Acta_11</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_12-Presencial">Acta_12</a>.</li>
-</ol>
-
-### Telemáticas:
-<ol>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_01-Telemática">Acta_01</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02-Telemática">Acta_02</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_03-Telemática">Acta_03</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_04-Telemática">Acta_04</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_05-Telemática">Acta_05</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_06-Telemática">Acta_06</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_07-Telemática">Acta_07</a>.</li>
-   <li><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_08-Telemática">Acta_08</a>.</li>
-</ol>
+<table border="0">
+   <tr>
+      <th><h3>Presenciales</h3></th>
+      <th><h3>Telemáticas</h3></th>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_01-Presencial">Acta_01</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_01-Telemática">Acta_01</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02-Presencial">Acta_02</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_02-Telemática">Acta_02</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_03-Presencial">Acta_03</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_03-Telemática">Acta_03</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_04-Presencial">Acta_04</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_04-Telemática">Acta_04</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_05-Presencial">Acta_05</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_05-Telemática">Acta_05</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_06-Presencial">Acta_06</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_06-Telemática">Acta_06</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_07-Presencial">Acta_07</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_07-Telemática">Acta_07</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_08-Presencial">Acta_08</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_08-Telemática">Acta_08</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_09-Presencial">Acta_09</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_09-Telemática">Acta_09</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_10-Presencial">Acta_10</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_10-Telemática">Acta_10</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_11-Presencial">Acta_11</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_11-Telemática">Acta_11</a>.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_12-Presencial">Acta_12</a>.</td>
+      <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_12-Telemática">Acta_12</a>.</td>
+   </tr>
+</table>
 
 ## Decisiones Arquitectónicas (ADR).
 <p align="justify">
