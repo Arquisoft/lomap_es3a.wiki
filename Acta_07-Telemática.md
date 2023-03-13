@@ -17,7 +17,7 @@ Hemos comprobado las tareas que ha realizado cada uno de cara a la entrega del p
 
 ## 📑 Trabajo realizado en casa:
 <p align="justify">
-Durante la reunión hemos corregido errores, a la vez que hemos avanzando en tareas que no teníamos previstas para la próxima entrega, como el poder añadir marcadores al POD.
+Durante la reunión hemos corregido errores en el front-end, a la vez que hemos avanzando en tareas que no teníamos previstas para la próxima entrega, como el poder añadir marcadores al POD.
 <p align="justify">
 También se han realizado los autoinformes, valorando el trabajo realizado por cada uno de los integrantes, y se ha desplegado la aplicación una última vez antes de ir a la revisión.
 </p>
