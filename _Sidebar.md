@@ -1,6 +1,7 @@
 # Panel de Navegación de GOMap!Ⓡ - lomap_es3a
 <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Home">Home</a>.
 ## Actas de desarrollo:
+<div align="center">
 <table border="0">
    <tr>
       <th><h3>Presenciales</h3></th>
@@ -55,6 +56,7 @@
       <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_12-Telemática">Acta_12</a>.</td>
    </tr>
 </table>
+</div>
 
 ## Decisiones Arquitectónicas (ADR).
 <p align="justify">
