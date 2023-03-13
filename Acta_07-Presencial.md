@@ -1,4 +1,4 @@
-# 📅 Fecha de la reunión: 06/03/2023
+# 📅 Fecha de la reunión: 13/03/2023
 
 ## 👨‍🎓 Participantes en el acta:
 
