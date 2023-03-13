@@ -12,15 +12,13 @@
 ## 📓 Tareas:
 ### Revisión previa:
 <p align="justify">
-Hemos puesto conocimientos en común, y tomado decisiones sobre como usar las tecnologías, y la jerarquia del proyecto em base a las nuevas problematicas que han ido surgiendo.
+Hemos puesto conocimientos en común sobre React, TypeScript y SOLID, y además, hemos comentado como usar dichas tecnologías correctamente y la jerarquia del proyecto en base a las nuevas problemáticas que han ido surgiendo.
 </p>
 
 ## 📑 Trabajo realizado en casa:
 <p align="justify">
-Durante la reunión hemos tomado más decisiones que pueden servirnos en el desarrollo del proyecto, y revisado como va el prototipo.
-<p align="justify">
-Hemos resuelto dudas entre los integrantes sobre las diferentes tecnologías que estamos utilizando en el proyecto y hemos acordado el sistema de creación para las css de al aplicación
+Hemos resuelto dudas entre los integrantes sobre las diferentes tecnologías que estamos utilizando en el proyecto y hemos acordado el sistema de creación para las css de la aplicación.
 </p>
 <p align="justify">
-Y Carlos ha trabajado en la documentación y ha investigado sobre el funcionamiento de las routes de BootStrap.
+Raúl ha estudiado el despliegue de la aplicación, Omar ha continuado desarrollando el front-end y Carlos ha trabajado en la documentación y ha investigado sobre el funcionamiento de las routes de BootStrap.
 </p>
