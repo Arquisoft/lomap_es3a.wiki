@@ -4,12 +4,16 @@
 </p>
 
 ## 🖥️ Desarrolladores del proyecto:
+<div align="center">
+
 |        Desarrolladores        |         UOs        |     Perfiles de GitHub      |
 |:-----------------------------:|:------------------:|:---------------------------:|
 |     Carlos Diez Fernández     | UO284373@uniovi.es | <a href="https://github.com/uo284373"><img alt="Carlos" src="https://img.shields.io/badge/UO284373-Carlos Diez-success"></a> |
 |     Raúl Fernández España     | UO278036@uniovi.es | <a href="https://github.com/UO278036"><img alt="Raúl" src="https://img.shields.io/badge/UO278036-Raúl Fernández-blue"></a> |
 |    Omar Teixeira González     | UO281847@uniovi.es | <a href="https://github.com/Omitg24"><img alt="Omar" src="https://img.shields.io/badge/UO281847-Omar Teixeira-red"></a> |
 |  David Leszek Warzynski Abril | UO278968@uniovi.es | <a href="https://github.com/UO278968"><img alt="David" src="https://img.shields.io/badge/UO278968-David Warzynski-purple"></a> |
+
+</div>
 
 ## 🗺️ Descripción del proyecto:
 <p align="justify">
@@ -20,6 +24,7 @@ Consiste en una aplicación, llamada GOMap!Ⓡ, en la que se dispondrá de mapas
 </p>
 
 ## 📜 Actas de las reuniones:
+<div align="center">
 <table border="0">
    <tr>
       <th><h3>Presenciales</h3></th>
@@ -74,6 +79,7 @@ Consiste en una aplicación, llamada GOMap!Ⓡ, en la que se dispondrá de mapas
       <td><a href="https://github.com/Arquisoft/lomap_es3a/wiki/Acta_12-Telemática">Acta_12</a>.</td>
    </tr>
 </table>
+</div>
 
 ## 🛠 Decisiones arquitectónicas:
 <p align="justify">
