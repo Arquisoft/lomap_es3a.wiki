@@ -9,7 +9,9 @@
 Necesidad de crear las interfaces de usuario del proyecto, es decir, el front-end.
 
 ## _Decisión_
-Se ha decidido emplear React para el diseño del frontend de la aplicación.
+<p align="justify">
+Se ha decidido emplear React para el diseño del frontend de la aplicación, partiendo de los ejemplos vistos en clase.
+</p>
 
 ## _Consecuencias_
 Se deberá leer la documentación, buscar información y tutoriales/cursos para aprender a utilizar el framework.
