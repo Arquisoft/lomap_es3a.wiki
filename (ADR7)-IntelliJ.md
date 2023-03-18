@@ -3,7 +3,7 @@
 13/02/2023
 
 ## _Estado_
-<img src="https://img.shields.io/badge/Rechazada-red" width="100">
+<img src="https://img.shields.io/badge/Reemplazada-informational" width="100">
 
 ## _Contexto_
 <p align="justify">
