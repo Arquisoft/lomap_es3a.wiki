@@ -12,7 +12,7 @@ Necesidad de utilizar un IDE para realizar el proyecto, que este especializado e
 
 ## _Decisión_
 <p align="justify">
-Se acepto la opción de utilizar <em>WebStorm</em> ya que fue comentado por un integrante del equipo y llegamos al consenso de que supone un entorno más especializado en desarrollo web, a pesar de necesitar más tiempo para conocer a fondo el entrono de desarrollo y poder hacer buen uso de las ventajas que nos proporciona, decidimos que es el _IDE_ adecuado para el proyecto.
+Se acepto la opción de utilizar <em>WebStorm</em> ya que fue comentado por un integrante del equipo y llegamos al consenso de que supone un entorno más especializado en desarrollo web, a pesar de necesitar más tiempo para conocer a fondo el entrono de desarrollo y poder hacer buen uso de las ventajas que nos proporciona, decidimos que es el <em>IDE</em> adecuado para el proyecto.
 </p>
 
 ## _Consecuencias_
