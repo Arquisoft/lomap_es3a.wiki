@@ -7,12 +7,12 @@
 
 ## _Contexto_
 <p align="justify">
-Necesidad de utilizar un sistema de base de datos para almacenar la información centralizada de la aplicación que no podemos guardar en los _PODs_ de los usuarios.
+Necesidad de utilizar un sistema de base de datos para almacenar la información centralizada de la aplicación que no podemos guardar en los <em>PODs</em> de los usuarios.
 </p>
 
 ## _Decisión_
 <p align="justify">
-Tras consultar varias opciones de sistemas de bases de datos, tanto relacionales como no relacionales, nos decantamos por un sistema _NOSQL_ que nos permite guardar la información en documentos. Además, cuenta con una gran cantidad de documentación que nos hace más fácil poder tratar con ella, puesto que ningún integrante tenemos experiencia previa, se integra perfectamente con _JavaScript_ y _TypeScript_ por lo que nos resulta una gran opción para este proyecto, por último otra ventaja es el poco consumo de recurso que presenta.
+Tras consultar varias opciones de sistemas de bases de datos, tanto relacionales como no relacionales, nos decantamos por un sistema _NOSQL_ que nos permite guardar la información en documentos. Además, cuenta con una gran cantidad de documentación que nos hace más fácil poder tratar con ella, puesto que ningún integrante tenemos experiencia previa, se integra perfectamente con <em>JavaScript</em> y <em>TypeScript</em> por lo que nos resulta una gran opción para este proyecto, por último otra ventaja es el poco consumo de recurso que presenta.
 </p>
 
 ## _Consecuencias_
