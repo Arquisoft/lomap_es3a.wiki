@@ -39,4 +39,4 @@ Se decide que la redacción de las actas será rotatoria entre los miembros del 
 
 ## 🌲 Ramificación en Git:
 Se ha creado una rama _develop_ para la realización del proyecto.
-El formato de las ramas será _<característica-x>_, siendo x el número de la funcionalidad en concreto.
+El formato de las ramas será _<UOXXXXXX-Development>_, siendo x el UO del desarrollador.
