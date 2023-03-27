@@ -37,3 +37,6 @@ Carlos y David terminarán la funcionalidad de leer marcadores del POD y comenza
 
 ## 📑 Trabajo realizado en clase:
 Reparto de tareas, corrección de bugs, registro del dominio del proyecto.
+
+## 🌲 Ramificación en Git:
+Se ha creado una rama _usability-tests_ para las pruebas de usabilidad del proyecto.
