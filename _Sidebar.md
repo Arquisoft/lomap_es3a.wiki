@@ -77,4 +77,5 @@ Página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wik
    <li>(ADR#11) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR11)-OpenStreetMap">OpenStreetMap</a>.</li>
    <li>(ADR#12) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR12)-PlantUML">PlantUML</a>.</li>
    <li>(ADR#13) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR13)-draw.io">draw.io</a>.</li>
+   <li>(ADR#14) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR14)-Jest">Jest</a>.</li>
 </ul>
