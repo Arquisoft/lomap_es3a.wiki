@@ -116,11 +116,6 @@ Para el desarrollo del proyecto se ha tomado la decisión de emplear las siguien
       Tras pasar por IntelliJ, los miembros del equipo optamos por cambiar a WebStorm, IDE de JetBrains, enfocado al desarrollo web, por lo que decidimos hacer el cambio para mejorar en el desarrollo.
       </p>
    </li>
-   <li>
-      MongoDB.
-      <p align="justify">
-      Decisión un poco precipitada, ya que, al momento de redacción de este documento aún no ha sido necesaria la implementación de una base de datos. Hemos elegido MongoDB por varias razones, la primera, al ser un lenguaje NoSQL lo tenemos reciente de asignaturas como <em>Repositorios de Información (RI)</em>, otra razón esque tras investigar los proyectos de otros años y hablar con varios de sus desarrolladores, llegamos a la conclusión de que puede ser una gran opción a tener en cuenta, cosa que aprovechamos.
-   </li>
 </ul>
 <p align="center">
    <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
@@ -128,7 +123,6 @@ Para el desarrollo del proyecto se ha tomado la decisión de emplear las siguien
    <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
    <img src="https://img.shields.io/badge/Solid-blueviolet?style=for-the-badge&logo=solid&logoColor=c8c9cb">
    <img src="https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=WebStorm&logoColor=white">
-   <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
 </p>
 <p align="justify">
 No obstante, si se quiere ver una información más extendida, puede hacerse a través de la página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Decisiones-Arquitectonicas">decisiones arquitectónicas</a>.
