@@ -1,4 +1,4 @@
-# Panel de Navegación de GOMap!Ⓡ - lomap_es3a
+<h1>Wiki de GOMap!Ⓡ - lomap_es3a</h1>
 <h2>
     <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Home">Home</a>.
 </h2>
