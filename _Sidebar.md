@@ -1,6 +1,15 @@
 # Panel de Navegación de GOMap!Ⓡ - lomap_es3a
-<a href="https://github.com/Arquisoft/lomap_es3a/wiki/Home">Home</a>.
-## Actas de desarrollo:
+<h2>
+    <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Home">Home</a>.
+</h2>
+
+<h2>
+    <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Dise%C3%B1os-de-Pantalla">Diseños de Pantalla</a>.
+</h2>
+
+<h2>
+    <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Actas-de-Desarrollo">Actas de Desarrollo</a>:
+</h2>
 <div align="center">
 <table border="0">
    <tr>
@@ -58,10 +67,9 @@
 </table>
 </div>
 
-## Decisiones Arquitectónicas (ADR).
-<p align="justify">
-Página principal sobre las <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Decisiones-Arquitectonicas">decisiones arquitectónicas</a>.
-</p>
+<h2>
+    <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Decisiones-Arquitectonicas">Decisiones Arquitectónicas</a>:
+</h2>
 <ul>
    <li>(ADR#0) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR0)-Template">Template</a>.</li>
    <li>(ADR#1) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR1)-Angular">Angular</a>.</li>
