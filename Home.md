@@ -136,6 +136,7 @@ No obstante, si se quiere ver una información más extendida, puede hacerse a t
    <li>Presione <a href="https://github.com/orgs/Arquisoft/projects/52">aquí</a> para acceder al <strong><em>kanban de documentación del proyecto</em></strong>.</li>
    <li>Presione <a href="https://github.com/orgs/Arquisoft/projects/55">aquí</a> para acceder al <strong><em>kanban del backend del proyecto</em></strong>.</li>
    <li>Presione <a href="https://github.com/orgs/Arquisoft/projects/56">aquí</a> para acceder al <strong><em>kanban del frontend del proyecto</em></strong>.</li>
+   <li>Presione <a href="https://github.com/orgs/Arquisoft/projects/59">aquí</a> para acceder al <strong><em>kanban de las pruebas del proyecto</em></strong>.</li>
    <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a/issues">aquí</a> para acceder a las <strong><em>issues del proyecto</strong></em>.</li>
    <li>Presione <a href="https://github.com/Arquisoft/lomap_es3a/discussions">aquí</a> para acceder a las <strong><em>discusiones del proyecto</strong></em>.</li>
 </ol>
