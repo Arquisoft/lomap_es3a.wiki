@@ -29,9 +29,9 @@ Concretamente, cada miembro del equipo ha realizado las siguientes tareas:
 Aumentar la cobertura de la aplicación mediante la realización de diferentes pruebas unitarias para los componentes de esta.
 </p>
 <ul>   
-   <li>Carlos aumentara la cobertura de test y modificar la funcionalidad de amigos para poder ver el mapa del resto de amigos.</li>
+   <li>Carlos terminará la funcionalidad de cambiar entre los diferentes mapas creados.</li>
    <li>Raúl añadirá la lista de amigos al perfil de usuario, e intentara añadir la lista de mapas al perfil.</li>
-   <li>Omar terminara la funcionalidad de cambiar entre los diferentes mapas creados./li>
+   <li>Omar aumentara la cobertura de test y modificar la funcionalidad de amigos para poder ver el mapa del resto de amigos. /li>
    <li>David subirá los comentarios al POD.</li>
 </ul>.
 
