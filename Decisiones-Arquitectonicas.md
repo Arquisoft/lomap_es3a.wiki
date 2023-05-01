@@ -27,5 +27,5 @@ A través de la siguiente lista se puede acceder a cada una de las decisiones ar
    <li>(ADR#15) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR15)-Cucumber">Cucumber</a>.</li>
    <li>(ADR#16) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR16)-Docker">Docker</a>.</li>
    <li>(ADR#17) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR17)-Discord">Discord</a>.</li>
-   <li>(ADR#18) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR18)-Discord">Gatling</a>.</li>
+   <li>(ADR#18) <a href="https://github.com/Arquisoft/lomap_es3a/wiki/(ADR18)-Gatling">Gatling</a>.</li>
 </ul>
