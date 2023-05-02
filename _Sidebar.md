@@ -8,7 +8,7 @@
 </h2>
 
 <h2>
-    <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Video-Promocional">Video Promocional</a>
+    <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Video-Promocional">Video Promocional</a>.
 </h2>
 
 <h2>
