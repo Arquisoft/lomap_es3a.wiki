@@ -8,8 +8,13 @@
 </h2>
 
 <h2>
+    <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Video-Promocional">Video Promocional</a>
+</h2>
+
+<h2>
     <a href="https://github.com/Arquisoft/lomap_es3a/wiki/Actas-de-Desarrollo">Actas de Desarrollo</a>:
 </h2>
+
 <div align="center">
 <table border="0">
    <tr>
